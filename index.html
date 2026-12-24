@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-NZ">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fashion catalogue</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f4f6f8; color: #172838; font: 16px/1.55 system-ui, sans-serif }
+  main { margin: 6vh auto; width: min(90%, 760px); border-top: 5px solid var(--accent) }
+  header { margin: 24px 0; color: var(--accent); font-weight: 650 }
+  h1 { font-size: clamp(1.9rem,5vw,3rem); line-height: 1.1; letter-spacing: -.04em; margin: 0 }
+  p { max-width: 64ch }
+  section { background: white; padding: clamp(16px,4vw,32px); border-radius: 12px; margin-top: 28px }
+  form { display: flex; flex-wrap: wrap; align-items: end; gap: 16px }
+  label { display: block; font-size: .93rem; font-weight: 550 }
+  select, input { accent-color: var(--accent); font: inherit }
+  select { display: block; max-width: 100%; margin-top: 6px; color: inherit; padding: 8px; border: 1px solid #a7b4bf; border-radius: 5px; background: white }
+  output { display: block; margin-top: 24px; border-top: 1px solid #d7e0e7; padding-top: 16px; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--accent); font-weight: 600 }
+  footer { margin-top: 18px; font-size: .85rem; color: #516373 }
+</style>
+<main style="--accent: #933f28">
+<header>fashion-catalogue-demo &nbsp; / &nbsp; Eager-Tech</header>
+<h1>Fashion catalogue</h1>
+<p>Find available pieces by size, fabric and price. A garment can be available in one size and sold out in another.</p>
+<section>
+<form id="controls">
+<label>Size<select name="size"><option value="">Any</option><option>S</option><option>M</option></select></label>
+<label>Fabric<select name="fabric"><option value="">Any</option><option>Linen</option><option>Wool</option></select></label>
+<label>Price<select name="priceBucket"><option value="">Any</option><option>Under €150</option><option>€150 – €300</option><option>€300 – €500</option><option>€500+</option></select></label>
+<label><input type="checkbox" name="inStock" checked> In stock</label>
+</form>
+<output id="result" aria-live="polite"></output>
+</section>
+<footer>Portfolio edition · Synthetic data · Runs locally</footer>
+</main>
+<script type="module">
+                   
+              
+                  
+                                             
+                  
+                                 
+                             
+                  
+ 
+
+                              
+                    
+                
+                                                                                         
+                       
+                  
+                  
+                    
+ 
+
+const PRICE_RANGES                                               = {
+  "Under €150": { min: 0, max: 150 },
+  "€150 – €300": { min: 150, max: 300 },
+  "€300 – €500": { min: 300, max: 500 },
+  "€500+": { min: 500, max: Infinity },
+};
+
+function filterProducts(products           , filters             )            {
+  return products.filter((p) => {
+    if (filters.category && p.category !== filters.category) return false;
+    if (filters.size && !p.sizes.some((s) => s.name === filters.size && s.inStock))
+      return false;
+    if (filters.priceBucket) {
+      const range = PRICE_RANGES[filters.priceBucket];
+      if (range && (p.priceEur < range.min || p.priceEur >= range.max)) return false;
+    }
+    if (filters.fabric) {
+      const f = filters.fabric.toLowerCase();
+      if (!p.fabric.composition.toLowerCase().includes(f)) return false;
+    }
+    if (filters.colour) {
+      const c = filters.colour.toLowerCase();
+      if (!p.colours.some((col) => col.name.toLowerCase().includes(c))) return false;
+    }
+    if (filters.inStock && !p.inStock) return false;
+    return true;
+  });
+}
+
+const form = document.querySelector('#controls')
+const result = document.querySelector('#result')
+function piece(name, priceEur, composition, available) {
+  return {
+    name, priceEur, fabric: { composition }, category: 'Clothing', colours: [],
+    sizes: ['S', 'M'].map(size => ({ name: size, inStock: available.includes(size) })),
+    inStock: available.length > 0
+  }
+}
+const products = [
+  piece('Box shirt', 120, 'Linen', ['S']),
+  piece('Wide trousers', 150, 'Linen', ['M']),
+  piece('Knit vest', 210, 'Wool', ['S', 'M']),
+  piece('Winter coat', 380, 'Wool', [])
+]
+function render() {
+  const filters = Object.fromEntries(new FormData(form))
+  filters.inStock = Boolean(filters.inStock)
+  result.textContent = filterProducts(products, filters).map(item => {
+    const sizes = item.sizes.filter(s => s.inStock).map(s => s.name).join(', ')
+    return item.name + '   ·   €' + item.priceEur + '   ·   ' + (sizes || 'Sold out')
+  }).join('\n') || 'No pieces match your filters.'
+}
+form.addEventListener('change', render)
+render()
+</script>
+</html>
