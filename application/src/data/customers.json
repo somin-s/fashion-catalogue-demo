@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cust-sample-1",
+    "name": "Sample Shopper 1",
+    "email": "demo@example.invalid",
+    "history": {
+      "viewed":     ["lavande-linen-midi", "rouge-bias-slip", "ivoire-silk-blouse", "garonne-wide-leg"],
+      "saved":      ["rouge-bias-slip", "lyon-trench"],
+      "purchased":  ["marin-knit-tee", "paris-ballet-flat"],
+      "sizeReferenceBrand": "Sézane",
+      "sizeReferenceSize": "36"
+    }
+  },
+  {
+    "id": "cust-sample-2",
+    "name": "Sample Shopper 2",
+    "email": "demo@example.invalid",
+    "history": {
+      "viewed":     ["amelie-prairie", "saint-tropez-beach", "ete-espadrille", "carre-silk-scarf"],
+      "saved":      ["amelie-prairie", "lunettes-sunglasses"],
+      "purchased":  ["colette-breton-stripe", "sienne-high-rise-jean"],
+      "sizeReferenceBrand": "Zara",
+      "sizeReferenceSize": "S"
+    }
+  }
+]

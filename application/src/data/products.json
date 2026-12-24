@@ -1,0 +1,4198 @@
+[
+  {
+    "id": "sol-dr-001",
+    "slug": "lavande-linen-midi",
+    "title": "Lavande Linen Midi Dress",
+    "category": "dresses",
+    "subcategory": "midi-dress",
+    "priceEur": 295,
+    "priceDisplay": "€295",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": false
+      },
+      {
+        "name": "42",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Lavande",
+        "hex": "#A89AB4",
+        "inStock": true
+      },
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% European linen",
+      "careNotes": [
+        "Cold hand wash",
+        "Line dry in shade",
+        "Cool iron"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "wedding-guest",
+      "holiday",
+      "weekend"
+    ],
+    "seasons": [
+      "summer",
+      "spring"
+    ],
+    "silhouette": "a-line",
+    "mood": [
+      "romantic",
+      "minimal"
+    ],
+    "softTags": [
+      "garden-friendly",
+      "non-bridal",
+      "photographs-well",
+      "breathable"
+    ],
+    "pairsWith": [
+      "sol-sh-001",
+      "sol-ac-002",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A weightless linen midi that drapes from the shoulder, fitted at the waist, and falls to a softly flared hem. Cut to wear over bare skin in heat — and over a fine knit in transitional weeks.",
+    "features": [
+      "Drop-shoulder construction",
+      "Hidden side-seam pockets",
+      "Self-tie waist (removable)",
+      "Lined bodice for opacity"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 42,
+      "praised": [
+        "drape",
+        "length",
+        "fabric weight"
+      ],
+      "criticised": [
+        "wrinkles easily — linen does"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-002",
+    "slug": "rouge-bias-slip",
+    "title": "Rouge Bias-Cut Slip Dress",
+    "category": "dresses",
+    "subcategory": "slip-dress",
+    "priceEur": 345,
+    "priceDisplay": "€345",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": false
+      },
+      {
+        "name": "40",
+        "inStock": true
+      },
+      {
+        "name": "42",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Rouge",
+        "hex": "#B23A48",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": false
+      }
+    ],
+    "fabric": {
+      "composition": "95% silk, 5% elastane",
+      "careNotes": [
+        "Dry clean recommended",
+        "Cool iron through cloth"
+      ],
+      "fit": "runs-small",
+      "stretch": true
+    },
+    "modelInfo": {
+      "height": "175 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "evening",
+      "cocktail",
+      "day-to-night"
+    ],
+    "seasons": [
+      "transitional",
+      "summer"
+    ],
+    "silhouette": "bias-cut",
+    "mood": [
+      "editorial",
+      "romantic",
+      "statement"
+    ],
+    "softTags": [
+      "evening",
+      "drapes-on-body",
+      "photographs-well"
+    ],
+    "pairsWith": [
+      "sol-ou-001",
+      "sol-sh-002",
+      "sol-kn-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A liquid silk slip cut on the bias to skim the body. Adjustable straps, French seams, and a hem that moves with you.",
+    "features": [
+      "Bias-cut construction",
+      "Adjustable spaghetti straps",
+      "French seams throughout"
+    ],
+    "reviewSummary": {
+      "rating": 4.8,
+      "count": 28,
+      "praised": [
+        "drape",
+        "colour depth",
+        "evening-versatile"
+      ],
+      "criticised": [
+        "runs slim in the bust"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-003",
+    "slug": "amelie-prairie",
+    "title": "Amélie Prairie Dress",
+    "category": "dresses",
+    "subcategory": "prairie-midi",
+    "priceEur": 325,
+    "priceDisplay": "€325",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      },
+      {
+        "name": "42",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Sand-Floral",
+        "hex": "#D9CFC1",
+        "inStock": true
+      },
+      {
+        "name": "Ink-Floral",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% cotton voile",
+      "careNotes": [
+        "Cold machine wash",
+        "Line dry"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "180 cm",
+      "sizeWorn": "38"
+    },
+    "occasions": [
+      "wedding-guest",
+      "holiday",
+      "weekend"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "silhouette": "prairie",
+    "mood": [
+      "romantic",
+      "classic"
+    ],
+    "softTags": [
+      "garden-friendly",
+      "non-bridal",
+      "tea-length",
+      "modest-arms"
+    ],
+    "pairsWith": [
+      "sol-sh-001",
+      "sol-ou-005",
+      "sol-ac-003"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Tiered cotton voile in a small floral print. Smocked across the back for shape without restriction. Long enough for grass underfoot.",
+    "features": [
+      "Three-tier construction",
+      "Smocked back panel",
+      "Buttoned placket front",
+      "Three-quarter puffed sleeves"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 36,
+      "praised": [
+        "fit through shoulders",
+        "print scale",
+        "ease of movement"
+      ],
+      "criticised": [
+        "sleeves run a touch full"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-004",
+    "slug": "etoile-cotton-mini",
+    "title": "Étoile Cotton Mini Dress",
+    "category": "dresses",
+    "subcategory": "mini-dress",
+    "priceEur": 215,
+    "priceDisplay": "€215",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#F5EFE6",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "98% cotton poplin, 2% elastane",
+      "careNotes": [
+        "Cool machine wash",
+        "Tumble low"
+      ],
+      "fit": "true-to-size",
+      "stretch": true
+    },
+    "modelInfo": {
+      "height": "172 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "weekend",
+      "holiday",
+      "day-to-night"
+    ],
+    "seasons": [
+      "summer",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "everyday",
+      "above-knee",
+      "pairs-with-flats"
+    ],
+    "pairsWith": [
+      "sol-sh-001",
+      "sol-sh-005",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A clean cotton poplin mini with a darted bodice and a softly A-line skirt. The shape you keep in the suitcase.",
+    "features": [
+      "Darted bodice",
+      "Hidden side zip",
+      "Square neckline"
+    ],
+    "reviewSummary": {
+      "rating": 4.4,
+      "count": 21,
+      "praised": [
+        "fit",
+        "length",
+        "fabric stiffness"
+      ],
+      "criticised": [
+        "wrinkles after a long day"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-005",
+    "slug": "nuit-silk-evening",
+    "title": "Nuit Silk Evening Dress",
+    "category": "dresses",
+    "subcategory": "evening-dress",
+    "priceEur": 525,
+    "priceDisplay": "€525",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": false
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Nuit",
+        "hex": "#0E0E1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% silk crêpe",
+      "careNotes": [
+        "Dry clean only"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "179 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "evening",
+      "cocktail"
+    ],
+    "seasons": [
+      "winter",
+      "transitional",
+      "autumn"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "editorial",
+      "statement"
+    ],
+    "softTags": [
+      "evening",
+      "black-tie-adjacent",
+      "long-sleeve"
+    ],
+    "pairsWith": [
+      "sol-sh-002",
+      "sol-ac-004",
+      "sol-ou-003"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Floor-length silk crêpe with a deep V at the back and long, fluid sleeves. Quiet from the front. Cinematic from behind.",
+    "features": [
+      "Deep-V back",
+      "Bias-cut sleeves",
+      "Hidden side zip",
+      "Fully lined"
+    ],
+    "reviewSummary": {
+      "rating": 4.9,
+      "count": 16,
+      "praised": [
+        "drape",
+        "back detail",
+        "sleeve fit"
+      ],
+      "criticised": [
+        "needs heel for length"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-006",
+    "slug": "fleur-cocktail-midi",
+    "title": "Fleur Cocktail Midi",
+    "category": "dresses",
+    "subcategory": "cocktail-midi",
+    "priceEur": 365,
+    "priceDisplay": "€365",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": false
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Bordeaux",
+        "hex": "#5C1F2A",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "92% viscose, 8% silk",
+      "careNotes": [
+        "Dry clean preferred"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "cocktail",
+      "evening",
+      "wedding-guest"
+    ],
+    "seasons": [
+      "autumn",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "editorial",
+      "romantic"
+    ],
+    "softTags": [
+      "cocktail",
+      "calf-length",
+      "draped-shoulder"
+    ],
+    "pairsWith": [
+      "sol-sh-002",
+      "sol-ac-002",
+      "sol-ac-004"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "An asymmetric draped midi with one bare shoulder and a softly gathered waist. Dressy without trying.",
+    "features": [
+      "One-shoulder neckline",
+      "Internal corseted waist",
+      "Lined hem",
+      "Concealed zip"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 22,
+      "praised": [
+        "shoulder shape",
+        "waist support"
+      ],
+      "criticised": [
+        "dry clean only"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-007",
+    "slug": "atelier-wool-shift",
+    "title": "Atelier Wool Shift",
+    "category": "dresses",
+    "subcategory": "shift-dress",
+    "priceEur": 385,
+    "priceDisplay": "€385",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Charcoal",
+        "hex": "#3A3A3A",
+        "inStock": true
+      },
+      {
+        "name": "Camel",
+        "hex": "#A8794A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% Italian wool",
+      "careNotes": [
+        "Dry clean",
+        "Steam refresh"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "180 cm",
+      "sizeWorn": "38"
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "day-to-night"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "silhouette": "tailored",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "tailored",
+      "shoulder-padding",
+      "office"
+    ],
+    "pairsWith": [
+      "sol-ou-001",
+      "sol-sh-003",
+      "sol-ac-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A clean tailored shift in Italian wool. Set-in sleeves, gentle shoulder, faced hem. The dress you stop thinking about.",
+    "features": [
+      "Set-in sleeves",
+      "Hand-tacked facings",
+      "Concealed back zip"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 31,
+      "praised": [
+        "construction",
+        "shoulder fit"
+      ],
+      "criticised": [
+        "needs slip for static"
+      ]
+    }
+  },
+  {
+    "id": "sol-dr-008",
+    "slug": "saint-tropez-beach",
+    "title": "Saint-Tropez Beach Dress",
+    "category": "dresses",
+    "subcategory": "beach-dress",
+    "priceEur": 165,
+    "priceDisplay": "€165",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": true
+      },
+      {
+        "name": "Marine-Stripe",
+        "hex": "#1F3A5F",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% cotton gauze",
+      "careNotes": [
+        "Machine wash cool"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "174 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "beach",
+      "holiday"
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "silhouette": "oversized",
+    "mood": [
+      "minimal",
+      "romantic"
+    ],
+    "softTags": [
+      "beach-cover-up",
+      "throw-on",
+      "loose"
+    ],
+    "pairsWith": [
+      "sol-sh-005",
+      "sol-ac-003",
+      "sol-ac-005"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Cotton gauze cover-up with raglan sleeves and a soft V neckline. Built to live in a beach bag.",
+    "features": [
+      "Raglan sleeves",
+      "Crochet trim at hem",
+      "Knee length"
+    ],
+    "reviewSummary": {
+      "rating": 4.4,
+      "count": 19,
+      "praised": [
+        "throw-on ease",
+        "fabric feel"
+      ],
+      "criticised": [
+        "semi-sheer in light colour"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-001",
+    "slug": "ivoire-silk-blouse",
+    "title": "Ivoire Silk Blouse",
+    "category": "tops",
+    "subcategory": "blouse",
+    "priceEur": 245,
+    "priceDisplay": "€245",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ivoire",
+        "hex": "#EFE8DA",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% mulberry silk",
+      "careNotes": [
+        "Dry clean preferred",
+        "Or cool hand wash + flat dry"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "day-to-night"
+    ],
+    "seasons": [
+      "transitional",
+      "spring",
+      "autumn"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "tuckable",
+      "pairs-with-tailoring"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-005",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Heavyweight mulberry silk, cut clean. Shell-button placket, French cuffs, soft camp collar. Made to tuck.",
+    "features": [
+      "19mm silk twill",
+      "French-seam construction",
+      "Mother-of-pearl buttons"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 51,
+      "praised": [
+        "weight",
+        "tuck shape",
+        "buttonhole quality"
+      ],
+      "criticised": [
+        "needs careful pressing"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-002",
+    "slug": "marin-knit-tee",
+    "title": "Marin Cotton Knit Tee",
+    "category": "tops",
+    "subcategory": "knit-tee",
+    "priceEur": 95,
+    "priceDisplay": "€95",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#F5EFE6",
+        "inStock": true
+      },
+      {
+        "name": "Marin",
+        "hex": "#1F3A5F",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% Pima cotton",
+      "careNotes": [
+        "Cool machine wash",
+        "Reshape and lay flat"
+      ],
+      "fit": "true-to-size",
+      "stretch": true
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "weekend",
+      "holiday",
+      "day-to-night"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "everyday",
+      "layering",
+      "soft"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-003",
+      "sol-kn-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Fine-gauge Pima cotton knit with a clean crew neck and tubular hems. The first layer everything else gets built on.",
+    "features": [
+      "Fine-gauge construction",
+      "Tubular neckline and hems",
+      "Side seams shaped for waist"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 88,
+      "praised": [
+        "softness",
+        "shape after washing",
+        "neckline"
+      ],
+      "criticised": [
+        "wish it came in more colours"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-003",
+    "slug": "noir-camisole",
+    "title": "Noir Bias Camisole",
+    "category": "tops",
+    "subcategory": "camisole",
+    "priceEur": 135,
+    "priceDisplay": "€135",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": false
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Champagne",
+        "hex": "#D6C7A1",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% silk satin",
+      "careNotes": [
+        "Dry clean preferred",
+        "Or cool hand wash"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "177 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "evening",
+      "cocktail",
+      "day-to-night"
+    ],
+    "seasons": [
+      "transitional",
+      "summer"
+    ],
+    "silhouette": "bias-cut",
+    "mood": [
+      "editorial",
+      "romantic"
+    ],
+    "softTags": [
+      "evening",
+      "tuckable",
+      "under-tailoring"
+    ],
+    "pairsWith": [
+      "sol-ou-001",
+      "sol-bt-001",
+      "sol-kn-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A bias-cut silk satin camisole with French seams and adjustable straps. Liquid drape under a blazer; bare under a jacket.",
+    "features": [
+      "Bias-cut",
+      "Adjustable straps",
+      "French-seam construction"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 33,
+      "praised": [
+        "drape",
+        "depth of colour"
+      ],
+      "criticised": [
+        "straps need shortening for petites"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-004",
+    "slug": "capitale-button-down",
+    "title": "Capitale Cotton Button-Down",
+    "category": "tops",
+    "subcategory": "button-down",
+    "priceEur": 175,
+    "priceDisplay": "€175",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "inStock": true
+      },
+      {
+        "name": "Pinstripe",
+        "hex": "#A8A39A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% cotton broadcloth",
+      "careNotes": [
+        "Machine wash cool",
+        "Iron medium"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "175 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend",
+      "day-to-night"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "transitional"
+    ],
+    "silhouette": "tailored",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "office",
+      "tuckable",
+      "untucked-with-jean"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-003",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Cotton broadcloth shirting with a soft point collar, French placket, and gently shaped sides. Tucked or loose, it sits.",
+    "features": [
+      "Point collar",
+      "French placket",
+      "Mother-of-pearl buttons"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 47,
+      "praised": [
+        "collar shape",
+        "fabric weight"
+      ],
+      "criticised": [
+        "wrinkles end-of-day"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-005",
+    "slug": "colette-breton-stripe",
+    "title": "Colette Breton Stripe",
+    "category": "tops",
+    "subcategory": "long-sleeve",
+    "priceEur": 125,
+    "priceDisplay": "€125",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Cream/Marine",
+        "hex": "#1F3A5F",
+        "inStock": true
+      },
+      {
+        "name": "Cream/Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% combed cotton",
+      "careNotes": [
+        "Machine wash cool"
+      ],
+      "fit": "true-to-size",
+      "stretch": true
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "weekend",
+      "holiday"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic"
+    ],
+    "softTags": [
+      "pairs-with-jean",
+      "everyday"
+    ],
+    "pairsWith": [
+      "sol-bt-003",
+      "sol-bt-006",
+      "sol-sh-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Heavyweight combed cotton in a true Breton stripe. Boat neck, three-quarter sleeves, square shoulder.",
+    "features": [
+      "Boat neckline",
+      "Three-quarter sleeves",
+      "Set-in shoulders"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 64,
+      "praised": [
+        "weight",
+        "stripe placement"
+      ],
+      "criticised": [
+        "runs slim through arm"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-006",
+    "slug": "alpes-ribbed-turtleneck",
+    "title": "Alpes Ribbed Turtleneck",
+    "category": "tops",
+    "subcategory": "turtleneck",
+    "priceEur": 165,
+    "priceDisplay": "€165",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#F5EFE6",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Camel",
+        "hex": "#A8794A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "80% merino, 20% cashmere",
+      "careNotes": [
+        "Hand wash cool",
+        "Lay flat to dry"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "layering",
+      "warm",
+      "under-blazer"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-004",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A fine 2x2 rib in merino-cashmere with a fold-over neck. Slim enough to layer under a blazer.",
+    "features": [
+      "2x2 rib structure",
+      "Fold-over neck",
+      "Set-in sleeve"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 38,
+      "praised": [
+        "softness",
+        "fit through arm"
+      ],
+      "criticised": [
+        "pills with bag strap"
+      ]
+    }
+  },
+  {
+    "id": "sol-tp-007",
+    "slug": "jardin-poplin-blouse",
+    "title": "Jardin Cotton Poplin Blouse",
+    "category": "tops",
+    "subcategory": "blouse",
+    "priceEur": 155,
+    "priceDisplay": "€155",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": false
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "hex": "#FFFFFF",
+        "inStock": true
+      },
+      {
+        "name": "Sage",
+        "hex": "#9FAA8B",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% organic cotton poplin",
+      "careNotes": [
+        "Machine wash cool"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "175 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "weekend",
+      "work"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "silhouette": "oversized",
+    "mood": [
+      "romantic",
+      "minimal"
+    ],
+    "softTags": [
+      "volume-sleeve",
+      "tucks-into-everything"
+    ],
+    "pairsWith": [
+      "sol-bt-006",
+      "sol-bt-005",
+      "sol-sh-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A loose poplin with volume sleeves and a soft tie at the wrist. Reads romantic at brunch, structured tucked under tailoring.",
+    "features": [
+      "Volume sleeve with wrist tie",
+      "Hidden placket",
+      "Curved hem"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 26,
+      "praised": [
+        "sleeve volume",
+        "fabric weight"
+      ],
+      "criticised": [
+        "needs ironing"
+      ]
+    }
+  },
+  {
+    "id": "sol-bt-001",
+    "slug": "garonne-wide-leg",
+    "title": "Garonne Wide-Leg Trouser",
+    "category": "bottoms",
+    "subcategory": "wide-leg-trouser",
+    "priceEur": 285,
+    "priceDisplay": "€285",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": false
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      },
+      {
+        "name": "42",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Stone",
+        "hex": "#A8A39A",
+        "inStock": true
+      },
+      {
+        "name": "Cream",
+        "hex": "#F5EFE6",
+        "inStock": false
+      }
+    ],
+    "fabric": {
+      "composition": "78% wool, 22% silk",
+      "careNotes": [
+        "Dry clean only",
+        "Steam to refresh between"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "180 cm",
+      "sizeWorn": "38"
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "day-to-night"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "wide-leg",
+    "mood": [
+      "minimal",
+      "classic",
+      "editorial"
+    ],
+    "softTags": [
+      "tailored",
+      "high-waist",
+      "drape-from-hip"
+    ],
+    "pairsWith": [
+      "sol-tp-001",
+      "sol-tp-003",
+      "sol-kn-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A high-rise wool-silk trouser with a flat front and a slow, full leg from the hip. Tailored to drape, not cling.",
+    "features": [
+      "High-rise, flat front",
+      "Side-seam pockets, single back welt",
+      "Unfinished hem for personal length"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 64,
+      "praised": [
+        "drape",
+        "waistband fit",
+        "fabric weight"
+      ],
+      "criticised": [
+        "needs hemming"
+      ]
+    }
+  },
+  {
+    "id": "sol-bt-002",
+    "slug": "loire-midi-skirt",
+    "title": "Loire Bias Midi Skirt",
+    "category": "bottoms",
+    "subcategory": "midi-skirt",
+    "priceEur": 225,
+    "priceDisplay": "€225",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": false
+      },
+      {
+        "name": "42",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Bordeaux",
+        "hex": "#5C1F2A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% viscose crepe",
+      "careNotes": [
+        "Dry clean preferred",
+        "Or cool hand wash"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "175 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "cocktail"
+    ],
+    "seasons": [
+      "transitional",
+      "autumn"
+    ],
+    "silhouette": "bias-cut",
+    "mood": [
+      "minimal",
+      "editorial"
+    ],
+    "softTags": [
+      "high-waist",
+      "drapes-on-body",
+      "tuckable-with"
+    ],
+    "pairsWith": [
+      "sol-tp-001",
+      "sol-tp-003",
+      "sol-kn-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A liquid viscose crepe cut on the bias, falling from a flat-front waist to a soft hem just below the calf.",
+    "features": [
+      "Bias-cut",
+      "Concealed side zip",
+      "Lined waistband"
+    ],
+    "reviewSummary": {
+      "rating": 4.4,
+      "count": 27,
+      "praised": [
+        "movement",
+        "waistband fit"
+      ],
+      "criticised": [
+        "needs a slip underneath in some lights"
+      ]
+    }
+  },
+  {
+    "id": "sol-bt-003",
+    "slug": "sienne-high-rise-jean",
+    "title": "Sienne High-Rise Jean",
+    "category": "bottoms",
+    "subcategory": "denim",
+    "priceEur": 225,
+    "priceDisplay": "€225",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "24",
+        "inStock": true
+      },
+      {
+        "name": "26",
+        "inStock": true
+      },
+      {
+        "name": "28",
+        "inStock": true
+      },
+      {
+        "name": "30",
+        "inStock": false
+      },
+      {
+        "name": "32",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Indigo",
+        "hex": "#2B3F5C",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "98% organic cotton, 2% elastane",
+      "careNotes": [
+        "Cool wash inside out"
+      ],
+      "fit": "true-to-size",
+      "stretch": true
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "26"
+    },
+    "occasions": [
+      "weekend",
+      "holiday"
+    ],
+    "seasons": [
+      "transitional",
+      "autumn",
+      "spring"
+    ],
+    "silhouette": "tailored",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "high-waist",
+      "straight-leg",
+      "ankle-length"
+    ],
+    "pairsWith": [
+      "sol-tp-002",
+      "sol-tp-004",
+      "sol-tp-005"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A high-rise straight-leg jean in Japanese stretch denim. Sits at the waist, cuts at the ankle, holds shape.",
+    "features": [
+      "High rise",
+      "Straight leg",
+      "Hidden hem stretch",
+      "Five-pocket detailing"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 73,
+      "praised": [
+        "waist fit",
+        "denim recovery"
+      ],
+      "criticised": [
+        "sits long on petites"
+      ]
+    }
+  },
+  {
+    "id": "sol-bt-004",
+    "slug": "obscur-leather-midi",
+    "title": "Obscur Leather Midi Skirt",
+    "category": "bottoms",
+    "subcategory": "leather-skirt",
+    "priceEur": 525,
+    "priceDisplay": "€525",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": false
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% Italian lamb leather",
+      "careNotes": [
+        "Specialist leather clean only"
+      ],
+      "fit": "runs-small",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "177 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "evening",
+      "cocktail",
+      "day-to-night"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "editorial",
+      "statement"
+    ],
+    "softTags": [
+      "leather",
+      "knee-length",
+      "high-waist"
+    ],
+    "pairsWith": [
+      "sol-tp-006",
+      "sol-tp-003",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Italian lamb leather, knee-length, with a clean panelled front and a concealed back zip. Reads modern, not biker.",
+    "features": [
+      "Panelled front",
+      "Concealed back zip",
+      "Lined to the knee"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 14,
+      "praised": [
+        "leather quality",
+        "fit through hip"
+      ],
+      "criticised": [
+        "size up if between"
+      ]
+    }
+  },
+  {
+    "id": "sol-bt-005",
+    "slug": "marais-pleated-trouser",
+    "title": "Marais Pleated Trouser",
+    "category": "bottoms",
+    "subcategory": "trouser",
+    "priceEur": 265,
+    "priceDisplay": "€265",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Stone",
+        "hex": "#A8A39A",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "70% wool, 30% mohair",
+      "careNotes": [
+        "Dry clean only"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "180 cm",
+      "sizeWorn": "38"
+    },
+    "occasions": [
+      "work",
+      "evening"
+    ],
+    "seasons": [
+      "autumn",
+      "winter"
+    ],
+    "silhouette": "wide-leg",
+    "mood": [
+      "editorial",
+      "classic"
+    ],
+    "softTags": [
+      "pleated",
+      "high-waist",
+      "drape-from-pleat"
+    ],
+    "pairsWith": [
+      "sol-tp-001",
+      "sol-tp-007",
+      "sol-kn-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Double-pleat wool-mohair with a fluid leg from the pleat down. Cool to the touch, structured to the eye.",
+    "features": [
+      "Double front pleats",
+      "Side-seam pockets",
+      "Tailored cuff"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 22,
+      "praised": [
+        "pleat shape",
+        "fabric handle"
+      ],
+      "criticised": [
+        "scratchy without lining"
+      ]
+    }
+  },
+  {
+    "id": "sol-bt-006",
+    "slug": "victoire-denim-a-line",
+    "title": "Victoire Denim A-Line Skirt",
+    "category": "bottoms",
+    "subcategory": "denim-skirt",
+    "priceEur": 185,
+    "priceDisplay": "€185",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Indigo",
+        "hex": "#2B3F5C",
+        "inStock": true
+      },
+      {
+        "name": "Ecru",
+        "hex": "#E5DCC6",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% organic cotton denim",
+      "careNotes": [
+        "Cool wash inside out"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "172 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "weekend",
+      "holiday"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "transitional"
+    ],
+    "silhouette": "a-line",
+    "mood": [
+      "classic"
+    ],
+    "softTags": [
+      "knee-length",
+      "high-waist",
+      "pairs-with-tee"
+    ],
+    "pairsWith": [
+      "sol-tp-002",
+      "sol-tp-005",
+      "sol-tp-007"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A clean A-line denim skirt that sits at the natural waist and falls just above the knee. Tucked-in friendly.",
+    "features": [
+      "Five-pocket detailing",
+      "Button-fly closure",
+      "Selvedge interior"
+    ],
+    "reviewSummary": {
+      "rating": 4.4,
+      "count": 35,
+      "praised": [
+        "fit",
+        "fabric stiffness"
+      ],
+      "criticised": [
+        "wish it came in black"
+      ]
+    }
+  },
+  {
+    "id": "sol-kn-001",
+    "slug": "brume-cashmere-crew",
+    "title": "Brume Cashmere Crew",
+    "category": "knitwear",
+    "subcategory": "crewneck",
+    "priceEur": 295,
+    "priceDisplay": "€295",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Brume",
+        "hex": "#C9C1B4",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Cream",
+        "hex": "#F5EFE6",
+        "inStock": true
+      },
+      {
+        "name": "Rouge",
+        "hex": "#B23A48",
+        "inStock": false
+      }
+    ],
+    "fabric": {
+      "composition": "100% Grade-A cashmere",
+      "careNotes": [
+        "Hand wash cool with cashmere shampoo",
+        "Lay flat to dry"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend",
+      "evening",
+      "day-to-night"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "layering",
+      "soft",
+      "everyday-luxury"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-002",
+      "sol-bt-005"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Two-ply Mongolian cashmere knit at 12-gauge for a fine, smooth surface. Clean crew, ribbed cuffs and hem.",
+    "features": [
+      "Two-ply cashmere",
+      "12-gauge knit",
+      "Ribbed cuffs and hem"
+    ],
+    "reviewSummary": {
+      "rating": 4.8,
+      "count": 112,
+      "praised": [
+        "softness",
+        "hand-feel",
+        "warmth-to-weight"
+      ],
+      "criticised": [
+        "needs careful washing"
+      ]
+    }
+  },
+  {
+    "id": "sol-kn-002",
+    "slug": "merle-ribbed-cardigan",
+    "title": "Merle Ribbed Cardigan",
+    "category": "knitwear",
+    "subcategory": "cardigan",
+    "priceEur": 265,
+    "priceDisplay": "€265",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": false
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": true
+      },
+      {
+        "name": "Forêt",
+        "hex": "#2F3E2E",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "60% wool, 40% cashmere",
+      "careNotes": [
+        "Hand wash cool",
+        "Lay flat to dry"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend",
+      "evening"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "layering",
+      "evening-over-slip",
+      "ribbed"
+    ],
+    "pairsWith": [
+      "sol-dr-002",
+      "sol-bt-002",
+      "sol-tp-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A wool-cashmere ribbed cardigan with horn buttons and a body that skims rather than blouses. Long enough to wear over a slip dress.",
+    "features": [
+      "5x2 rib structure",
+      "Real horn buttons",
+      "Set-in sleeve, hip-length"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 47,
+      "praised": [
+        "body shape",
+        "button quality",
+        "warmth"
+      ],
+      "criticised": [
+        "sleeves a touch long"
+      ]
+    }
+  },
+  {
+    "id": "sol-kn-003",
+    "slug": "corse-cashmere-turtleneck",
+    "title": "Corse Cashmere Turtleneck",
+    "category": "knitwear",
+    "subcategory": "turtleneck",
+    "priceEur": 325,
+    "priceDisplay": "€325",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ivory",
+        "hex": "#EFE8DA",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% cashmere (10-gauge)",
+      "careNotes": [
+        "Hand wash cool"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "weekend"
+    ],
+    "seasons": [
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "layering",
+      "warm",
+      "turtleneck"
+    ],
+    "pairsWith": [
+      "sol-bt-004",
+      "sol-bt-005",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A 10-gauge cashmere turtleneck with a soft fold neck and ribbed everything-else. Sits clean under a blazer.",
+    "features": [
+      "Fold neckline",
+      "Ribbed cuffs and hem",
+      "Side seams"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 41,
+      "praised": [
+        "fineness of knit",
+        "neck height"
+      ],
+      "criticised": [
+        "snags if rough with rings"
+      ]
+    }
+  },
+  {
+    "id": "sol-kn-004",
+    "slug": "monaco-knit-vest",
+    "title": "Monaco Knit Vest",
+    "category": "knitwear",
+    "subcategory": "vest",
+    "priceEur": 195,
+    "priceDisplay": "€195",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": false
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Camel",
+        "hex": "#A8794A",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "85% wool, 15% cashmere",
+      "careNotes": [
+        "Hand wash cool"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend"
+    ],
+    "seasons": [
+      "autumn",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "editorial"
+    ],
+    "softTags": [
+      "layering",
+      "v-neck",
+      "preppy-adjacent"
+    ],
+    "pairsWith": [
+      "sol-tp-004",
+      "sol-tp-007",
+      "sol-bt-003"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A V-neck wool-cashmere vest with ribbed armholes and a clean trim. Over a poplin shirt: instant.",
+    "features": [
+      "Deep V-neck",
+      "Ribbed armholes",
+      "Fully fashioned shoulders"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 18,
+      "praised": [
+        "proportion",
+        "fit at shoulder"
+      ],
+      "criticised": [
+        "short on tall frames"
+      ]
+    }
+  },
+  {
+    "id": "sol-kn-005",
+    "slug": "provence-oversized-crew",
+    "title": "Provence Oversized Crew",
+    "category": "knitwear",
+    "subcategory": "crewneck",
+    "priceEur": 285,
+    "priceDisplay": "€285",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Sand",
+        "hex": "#D9CFC1",
+        "inStock": true
+      },
+      {
+        "name": "Marine",
+        "hex": "#1F3A5F",
+        "inStock": true
+      },
+      {
+        "name": "Forêt",
+        "hex": "#2F3E2E",
+        "inStock": false
+      }
+    ],
+    "fabric": {
+      "composition": "100% organic merino",
+      "careNotes": [
+        "Hand wash cool"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "175 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "weekend",
+      "holiday"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "oversized",
+    "mood": [
+      "minimal"
+    ],
+    "softTags": [
+      "oversized",
+      "throw-on",
+      "soft"
+    ],
+    "pairsWith": [
+      "sol-bt-003",
+      "sol-bt-006",
+      "sol-sh-003"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Heavyweight organic merino in a relaxed silhouette. Drop shoulder, ribbed everything, hits at the hip.",
+    "features": [
+      "Drop shoulder",
+      "Ribbed cuffs and hem",
+      "Heavyweight gauge"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 29,
+      "praised": [
+        "weight",
+        "shoulder shape"
+      ],
+      "criticised": [
+        "needs careful storage"
+      ]
+    }
+  },
+  {
+    "id": "sol-ou-001",
+    "slug": "lyon-trench",
+    "title": "Lyon Trench Coat",
+    "category": "outerwear",
+    "subcategory": "trench",
+    "priceEur": 695,
+    "priceDisplay": "€695",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Sand",
+        "hex": "#D9CFC1",
+        "inStock": true
+      },
+      {
+        "name": "Olive",
+        "hex": "#666941",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% cotton gabardine",
+      "careNotes": [
+        "Dry clean",
+        "Brush refresh"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "work",
+      "weekend",
+      "day-to-night"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "transitional"
+    ],
+    "silhouette": "tailored",
+    "mood": [
+      "classic",
+      "editorial"
+    ],
+    "softTags": [
+      "double-breasted",
+      "knee-length",
+      "iconic"
+    ],
+    "pairsWith": [
+      "sol-dr-002",
+      "sol-bt-001",
+      "sol-tp-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A double-breasted gabardine trench at the knee with a storm flap, gun yoke, and a self-fabric belt. Cut for over-the-shoulder.",
+    "features": [
+      "Double-breasted",
+      "Storm flap and gun yoke",
+      "Self-fabric belt",
+      "Removable shoulder epaulettes"
+    ],
+    "reviewSummary": {
+      "rating": 4.8,
+      "count": 56,
+      "praised": [
+        "construction",
+        "lining quality",
+        "fit at shoulder"
+      ],
+      "criticised": [
+        "sleeves run long for petites"
+      ]
+    }
+  },
+  {
+    "id": "sol-ou-002",
+    "slug": "sorbonne-blazer",
+    "title": "Sorbonne Wool Blazer",
+    "category": "outerwear",
+    "subcategory": "blazer",
+    "priceEur": 525,
+    "priceDisplay": "€525",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "34",
+        "inStock": true
+      },
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": false
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Charcoal",
+        "hex": "#3A3A3A",
+        "inStock": true
+      },
+      {
+        "name": "Camel",
+        "hex": "#A8794A",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% Italian wool",
+      "careNotes": [
+        "Dry clean only"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "180 cm",
+      "sizeWorn": "36"
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "day-to-night"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "tailored",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "tailored",
+      "double-breasted",
+      "office"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-005",
+      "sol-tp-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Double-breasted Italian wool with shaped peak lapels and a structured shoulder. Built like a suit, worn like a coat.",
+    "features": [
+      "Peak lapels",
+      "Pad-stitched chest",
+      "Full canvas construction",
+      "Functional buttonholes"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 32,
+      "praised": [
+        "construction",
+        "shoulder shape"
+      ],
+      "criticised": [
+        "heavy for travel"
+      ]
+    }
+  },
+  {
+    "id": "sol-ou-003",
+    "slug": "motorcycle-leather",
+    "title": "Vélo Leather Jacket",
+    "category": "outerwear",
+    "subcategory": "leather-jacket",
+    "priceEur": 895,
+    "priceDisplay": "€895",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% Italian lamb leather",
+      "careNotes": [
+        "Specialist leather clean only"
+      ],
+      "fit": "runs-small",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "176 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "weekend",
+      "evening",
+      "day-to-night"
+    ],
+    "seasons": [
+      "autumn",
+      "spring",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "editorial",
+      "statement"
+    ],
+    "softTags": [
+      "leather",
+      "asymmetric-zip",
+      "iconic"
+    ],
+    "pairsWith": [
+      "sol-dr-002",
+      "sol-bt-003",
+      "sol-tp-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "An asymmetric-zip biker in supple Italian lamb. Cropped, snapped lapels, ribbed side panels.",
+    "features": [
+      "Asymmetric front zip",
+      "Snap-down lapels",
+      "Ribbed side panels",
+      "Fully lined"
+    ],
+    "reviewSummary": {
+      "rating": 4.8,
+      "count": 24,
+      "praised": [
+        "leather quality",
+        "fit at shoulder"
+      ],
+      "criticised": [
+        "size up if between"
+      ]
+    }
+  },
+  {
+    "id": "sol-ou-004",
+    "slug": "marais-peacoat",
+    "title": "Marais Wool Peacoat",
+    "category": "outerwear",
+    "subcategory": "peacoat",
+    "priceEur": 545,
+    "priceDisplay": "€545",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": false
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Marine",
+        "hex": "#1F3A5F",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "80% wool, 20% cashmere",
+      "careNotes": [
+        "Dry clean only"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "178 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend"
+    ],
+    "seasons": [
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "tailored",
+    "mood": [
+      "classic"
+    ],
+    "softTags": [
+      "double-breasted",
+      "warm",
+      "hip-length"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-003",
+      "sol-kn-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A heavyweight wool-cashmere peacoat with horn buttons and a notched lapel. Cut hip-length for layering over knits.",
+    "features": [
+      "Double-breasted",
+      "Notched lapel",
+      "Horn buttons",
+      "Internal welt pockets"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 41,
+      "praised": [
+        "weight",
+        "warmth",
+        "lapel shape"
+      ],
+      "criticised": [
+        "weighty for travel"
+      ]
+    }
+  },
+  {
+    "id": "sol-ou-005",
+    "slug": "longline-cardigan-coat",
+    "title": "Longline Cardigan Coat",
+    "category": "outerwear",
+    "subcategory": "knit-coat",
+    "priceEur": 425,
+    "priceDisplay": "€425",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "XS",
+        "inStock": true
+      },
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Cream",
+        "hex": "#F5EFE6",
+        "inStock": true
+      },
+      {
+        "name": "Ink",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "70% wool, 30% alpaca",
+      "careNotes": [
+        "Dry clean only"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "modelInfo": {
+      "height": "180 cm",
+      "sizeWorn": "S"
+    },
+    "occasions": [
+      "work",
+      "weekend"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "oversized",
+    "mood": [
+      "minimal",
+      "romantic"
+    ],
+    "softTags": [
+      "throw-on",
+      "long",
+      "soft-tailoring"
+    ],
+    "pairsWith": [
+      "sol-dr-003",
+      "sol-bt-001",
+      "sol-tp-006"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A floor-grazing wool-alpaca knit coat with an open front, patch pockets, and a self-belt. Tailoring's soft sister.",
+    "features": [
+      "Open front, self-belt",
+      "Patch pockets",
+      "Drop shoulder"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 27,
+      "praised": [
+        "softness",
+        "length"
+      ],
+      "criticised": [
+        "pills with friction"
+      ]
+    }
+  },
+  {
+    "id": "sol-sh-001",
+    "slug": "paris-ballet-flat",
+    "title": "Paris Leather Ballet Flat",
+    "category": "shoes",
+    "subcategory": "flat",
+    "priceEur": 245,
+    "priceDisplay": "€245",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "37",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "39",
+        "inStock": false
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Nude",
+        "hex": "#D9C5B0",
+        "inStock": true
+      },
+      {
+        "name": "Rouge",
+        "hex": "#B23A48",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Italian nappa leather upper, leather lining",
+      "careNotes": [
+        "Wipe with damp cloth",
+        "Use leather conditioner"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "occasions": [
+      "weekend",
+      "holiday",
+      "day-to-night"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "everyday",
+      "leather",
+      "pairs-with-everything"
+    ],
+    "pairsWith": [
+      "sol-dr-001",
+      "sol-dr-003",
+      "sol-bt-006"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Italian nappa leather ballet with a thin sole and a small grosgrain bow. The shoe you walk for hours in.",
+    "features": [
+      "Nappa leather upper",
+      "Leather lining and sole edge",
+      "Grosgrain bow",
+      "Padded footbed"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 89,
+      "praised": [
+        "softness",
+        "no break-in"
+      ],
+      "criticised": [
+        "sole wears on rough city"
+      ]
+    }
+  },
+  {
+    "id": "sol-sh-002",
+    "slug": "riviera-heeled-sandal",
+    "title": "Riviera Heeled Sandal",
+    "category": "shoes",
+    "subcategory": "heel",
+    "priceEur": 295,
+    "priceDisplay": "€295",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "37",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": false
+      },
+      {
+        "name": "39",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Italian leather upper and sole",
+      "careNotes": [
+        "Wipe with damp cloth"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "occasions": [
+      "evening",
+      "cocktail",
+      "wedding-guest"
+    ],
+    "seasons": [
+      "summer",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "editorial",
+      "classic"
+    ],
+    "softTags": [
+      "evening",
+      "ankle-strap",
+      "75mm-heel"
+    ],
+    "pairsWith": [
+      "sol-dr-002",
+      "sol-dr-005",
+      "sol-bt-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A 75mm leather sandal with a thin ankle strap and an exposed counter. Made to be walked in, not just photographed.",
+    "features": [
+      "75mm heel",
+      "Ankle strap with buckle",
+      "Leather footbed"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 38,
+      "praised": [
+        "walkable height",
+        "strap fit"
+      ],
+      "criticised": [
+        "leather needs softening"
+      ]
+    }
+  },
+  {
+    "id": "sol-sh-003",
+    "slug": "chevalier-ankle-boot",
+    "title": "Chevalier Leather Ankle Boot",
+    "category": "shoes",
+    "subcategory": "ankle-boot",
+    "priceEur": 425,
+    "priceDisplay": "€425",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "37",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "39",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Brown",
+        "hex": "#54382A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Italian leather upper, leather sole",
+      "careNotes": [
+        "Brush regularly",
+        "Leather conditioner once a season"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "occasions": [
+      "work",
+      "weekend"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "walkable",
+      "side-zip",
+      "50mm-heel"
+    ],
+    "pairsWith": [
+      "sol-dr-007",
+      "sol-bt-005",
+      "sol-kn-005"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A 50mm leather ankle boot with a clean side zip and a Goodyear-welted sole. The boot you re-sole, not replace.",
+    "features": [
+      "50mm stacked heel",
+      "Side zip",
+      "Goodyear-welted sole"
+    ],
+    "reviewSummary": {
+      "rating": 4.8,
+      "count": 71,
+      "praised": [
+        "construction",
+        "shape"
+      ],
+      "criticised": [
+        "needs leather conditioner"
+      ]
+    }
+  },
+  {
+    "id": "sol-sh-004",
+    "slug": "noir-knee-boot",
+    "title": "Noir Leather Knee Boot",
+    "category": "shoes",
+    "subcategory": "knee-boot",
+    "priceEur": 645,
+    "priceDisplay": "€645",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "37",
+        "inStock": false
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "39",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Italian leather upper and lining",
+      "careNotes": [
+        "Use leather conditioner"
+      ],
+      "fit": "true-to-size",
+      "stretch": false
+    },
+    "occasions": [
+      "evening",
+      "work"
+    ],
+    "seasons": [
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "editorial",
+      "statement"
+    ],
+    "softTags": [
+      "knee-height",
+      "side-zip",
+      "50mm-heel"
+    ],
+    "pairsWith": [
+      "sol-dr-005",
+      "sol-bt-004",
+      "sol-kn-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A knee-height leather boot with a clean shaft and a sculpted 50mm heel. Lined to the calf, soled for city wear.",
+    "features": [
+      "Knee height",
+      "50mm stacked heel",
+      "Side zip",
+      "Lined shaft"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 22,
+      "praised": [
+        "calf fit options",
+        "leather quality"
+      ],
+      "criticised": [
+        "narrow at instep"
+      ]
+    }
+  },
+  {
+    "id": "sol-sh-005",
+    "slug": "ete-espadrille",
+    "title": "Été Linen Espadrille",
+    "category": "shoes",
+    "subcategory": "flat",
+    "priceEur": 145,
+    "priceDisplay": "€145",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "36",
+        "inStock": true
+      },
+      {
+        "name": "37",
+        "inStock": true
+      },
+      {
+        "name": "38",
+        "inStock": true
+      },
+      {
+        "name": "39",
+        "inStock": true
+      },
+      {
+        "name": "40",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": true
+      },
+      {
+        "name": "Marine",
+        "hex": "#1F3A5F",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Linen upper, jute sole",
+      "careNotes": [
+        "Wipe with damp cloth",
+        "Air-dry"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "occasions": [
+      "holiday",
+      "beach",
+      "weekend"
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "minimal",
+      "classic"
+    ],
+    "softTags": [
+      "flat",
+      "jute-sole",
+      "ankle-tie"
+    ],
+    "pairsWith": [
+      "sol-dr-008",
+      "sol-bt-003",
+      "sol-tp-007"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Linen-uppered espadrille on a jute sole with a thin ankle tie. The shoe you forget you're wearing.",
+    "features": [
+      "Linen upper",
+      "Jute and rubber sole",
+      "Ankle tie ribbon"
+    ],
+    "reviewSummary": {
+      "rating": 4.4,
+      "count": 53,
+      "praised": [
+        "lightness",
+        "linen feel"
+      ],
+      "criticised": [
+        "not built for wet weather"
+      ]
+    }
+  },
+  {
+    "id": "sol-ac-001",
+    "slug": "ceinture-leather-belt",
+    "title": "Ceinture Italian Leather Belt",
+    "category": "accessories",
+    "subcategory": "belt",
+    "priceEur": 145,
+    "priceDisplay": "€145",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "S",
+        "inStock": true
+      },
+      {
+        "name": "M",
+        "inStock": true
+      },
+      {
+        "name": "L",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Cognac",
+        "hex": "#704A2D",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Italian leather, brass buckle",
+      "careNotes": [
+        "Wipe with damp cloth"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "occasions": [
+      "work",
+      "weekend"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "narrow",
+      "brass-buckle",
+      "everyday"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-bt-003",
+      "sol-dr-007"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A 25mm vegetable-tanned leather belt with a hand-finished brass buckle. Ages well.",
+    "features": [
+      "25mm width",
+      "Brass buckle",
+      "Edge-paint finish"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 64,
+      "praised": [
+        "leather quality",
+        "buckle weight"
+      ],
+      "criticised": [
+        "takes a week to soften"
+      ]
+    }
+  },
+  {
+    "id": "sol-ac-002",
+    "slug": "structured-tote",
+    "title": "Marais Structured Leather Tote",
+    "category": "accessories",
+    "subcategory": "bag",
+    "priceEur": 525,
+    "priceDisplay": "€525",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "One",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Cognac",
+        "hex": "#704A2D",
+        "inStock": true
+      },
+      {
+        "name": "Bone",
+        "hex": "#EFE8DA",
+        "inStock": false
+      }
+    ],
+    "fabric": {
+      "composition": "Italian leather, suede lining",
+      "careNotes": [
+        "Wipe with damp cloth",
+        "Store with dust bag"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "occasions": [
+      "work",
+      "day-to-night"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "structured",
+      "laptop-friendly",
+      "magnet-closure"
+    ],
+    "pairsWith": [
+      "sol-bt-001",
+      "sol-dr-007",
+      "sol-ou-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A structured leather tote with a flat bottom, magnetic closure, and internal pockets. Fits a 14\" laptop.",
+    "features": [
+      "Magnetic closure",
+      "Suede lining",
+      "Internal zip + slip pockets",
+      "Fits a 14\" laptop"
+    ],
+    "reviewSummary": {
+      "rating": 4.8,
+      "count": 92,
+      "praised": [
+        "structure",
+        "interior layout"
+      ],
+      "criticised": [
+        "heavier than expected"
+      ]
+    }
+  },
+  {
+    "id": "sol-ac-003",
+    "slug": "carre-silk-scarf",
+    "title": "Carré Silk Scarf",
+    "category": "accessories",
+    "subcategory": "scarf",
+    "priceEur": 195,
+    "priceDisplay": "€195",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "90×90 cm",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Lavande",
+        "hex": "#A89AB4",
+        "inStock": true
+      },
+      {
+        "name": "Rouge",
+        "hex": "#B23A48",
+        "inStock": true
+      },
+      {
+        "name": "Marine",
+        "hex": "#1F3A5F",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "100% silk twill",
+      "careNotes": [
+        "Dry clean only"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "occasions": [
+      "work",
+      "weekend",
+      "evening",
+      "holiday"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "romantic"
+    ],
+    "softTags": [
+      "hand-rolled",
+      "printed",
+      "neck-or-hair"
+    ],
+    "pairsWith": [
+      "sol-tp-001",
+      "sol-dr-001",
+      "sol-ac-002"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A 90 cm hand-rolled silk twill carré in a printed border design. Worn at the neck, in the hair, or knotted to the bag.",
+    "features": [
+      "Hand-rolled edges",
+      "Silk twill",
+      "Printed in Italy"
+    ],
+    "reviewSummary": {
+      "rating": 4.7,
+      "count": 38,
+      "praised": [
+        "print quality",
+        "drape"
+      ],
+      "criticised": [
+        "dry clean only"
+      ]
+    }
+  },
+  {
+    "id": "sol-ac-004",
+    "slug": "ovale-hoop-earrings",
+    "title": "Ovale Gold Hoop Earrings",
+    "category": "accessories",
+    "subcategory": "earrings",
+    "priceEur": 175,
+    "priceDisplay": "€175",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "Small",
+        "inStock": true
+      },
+      {
+        "name": "Medium",
+        "inStock": true
+      },
+      {
+        "name": "Large",
+        "inStock": false
+      }
+    ],
+    "colours": [
+      {
+        "name": "Gold",
+        "hex": "#C5A572",
+        "inStock": true
+      },
+      {
+        "name": "Silver",
+        "hex": "#C0C0C0",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "18k gold-plated brass / sterling silver",
+      "careNotes": [
+        "Wipe with soft cloth"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "occasions": [
+      "work",
+      "evening",
+      "day-to-night",
+      "cocktail"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "minimal"
+    ],
+    "softTags": [
+      "everyday",
+      "lightweight",
+      "hypoallergenic-post"
+    ],
+    "pairsWith": [
+      "sol-dr-002",
+      "sol-tp-001",
+      "sol-ac-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Thin oval hoops in 18k gold-plated brass with a hinged hypoallergenic post. The earring you sleep in.",
+    "features": [
+      "Hinged closure",
+      "Hypoallergenic post",
+      "Lightweight"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 51,
+      "praised": [
+        "weight",
+        "post comfort"
+      ],
+      "criticised": [
+        "plating wears with perfume"
+      ]
+    }
+  },
+  {
+    "id": "sol-ac-005",
+    "slug": "lunettes-sunglasses",
+    "title": "Lunettes Acetate Sunglasses",
+    "category": "accessories",
+    "subcategory": "sunglasses",
+    "priceEur": 245,
+    "priceDisplay": "€245",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "One",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Tortoise",
+        "hex": "#603C1A",
+        "inStock": true
+      },
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      }
+    ],
+    "fabric": {
+      "composition": "Italian acetate, CR-39 lenses",
+      "careNotes": [
+        "Clean with lens cloth",
+        "Store in case"
+      ],
+      "fit": "varies",
+      "stretch": false
+    },
+    "occasions": [
+      "holiday",
+      "weekend",
+      "beach"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic",
+      "editorial"
+    ],
+    "softTags": [
+      "uv-400",
+      "polarised",
+      "acetate"
+    ],
+    "pairsWith": [
+      "sol-dr-008",
+      "sol-tp-005",
+      "sol-ac-003"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "Italian acetate frame with a soft cat-eye shape and polarised CR-39 lenses. UV-400.",
+    "features": [
+      "Polarised CR-39 lenses",
+      "Italian acetate",
+      "Hand-polished"
+    ],
+    "reviewSummary": {
+      "rating": 4.5,
+      "count": 33,
+      "praised": [
+        "frame shape",
+        "lens clarity"
+      ],
+      "criticised": [
+        "case is plain"
+      ]
+    }
+  },
+  {
+    "id": "sol-ac-006",
+    "slug": "beret-noir",
+    "title": "Béret Wool Cap",
+    "category": "accessories",
+    "subcategory": "hat",
+    "priceEur": 95,
+    "priceDisplay": "€95",
+    "inStock": true,
+    "sizes": [
+      {
+        "name": "One",
+        "inStock": true
+      }
+    ],
+    "colours": [
+      {
+        "name": "Black",
+        "hex": "#1A1A1A",
+        "inStock": true
+      },
+      {
+        "name": "Camel",
+        "hex": "#A8794A",
+        "inStock": true
+      },
+      {
+        "name": "Rouge",
+        "hex": "#B23A48",
+        "inStock": false
+      }
+    ],
+    "fabric": {
+      "composition": "100% merino wool",
+      "careNotes": [
+        "Spot clean",
+        "Air-dry"
+      ],
+      "fit": "varies",
+      "stretch": true
+    },
+    "occasions": [
+      "weekend",
+      "holiday"
+    ],
+    "seasons": [
+      "autumn",
+      "winter",
+      "transitional"
+    ],
+    "silhouette": "fitted",
+    "mood": [
+      "classic"
+    ],
+    "softTags": [
+      "wool",
+      "headband-fit",
+      "iconic"
+    ],
+    "pairsWith": [
+      "sol-ou-001",
+      "sol-ou-004",
+      "sol-kn-001"
+    ],
+    "images": [
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg",
+      "/placeholder.svg"
+    ],
+    "description": "A traditional wool béret in fine merino with a soft inner headband and a hand-finished centre.",
+    "features": [
+      "100% merino wool",
+      "Soft inner headband",
+      "Hand-finished centre"
+    ],
+    "reviewSummary": {
+      "rating": 4.6,
+      "count": 28,
+      "praised": [
+        "weight",
+        "headband softness"
+      ],
+      "criticised": [
+        "not for very large heads"
+      ]
+    }
+  }
+]

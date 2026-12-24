@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-display), "EB Garamond", ui-serif, Georgia, serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* Fonts — EB Garamond display (from next/font in layout.tsx),
+     Inter body (from next/font in layout.tsx) */
+  --font-sans: var(--font-body), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-solene), "EB Garamond", ui-serif, Georgia, serif;
+
+  /* Solène brand tokens — Parisian editorial / Rouje-adjacent.
+     Cream page · ink text · rouge signature · sand mute. */
+  --solene-cream: #F5EFE6;
+  --solene-rouge: #B23A48;
+  --solene-ink:   #1A1A1A;
+  --solene-sand:  #D9CFC1;
+  --solene-bone:  #FBF8F3;
+
+  /* shadcn semantic mapping */
+  --background: var(--solene-cream);
+  --foreground: var(--solene-ink);
+  --card: var(--solene-bone);
+  --card-foreground: var(--solene-ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--solene-ink);
+  --primary: var(--solene-ink);
+  --primary-foreground: var(--solene-cream);
+  --secondary: var(--solene-sand);
+  --secondary-foreground: var(--solene-ink);
+  --muted: var(--solene-sand);
+  --muted-foreground: #6b6360;
+  --accent: var(--solene-rouge);
+  --accent-foreground: #ffffff;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #e5dccd;
+  --input: #e5dccd;
+  --ring: var(--solene-ink);
+  --chart-1: var(--solene-ink);
+  --chart-2: var(--solene-rouge);
+  --chart-3: #6b6360;
+  --chart-4: var(--solene-sand);
+  --chart-5: #b3aeb0;
+  --radius: 0.125rem;             /* editorial — almost square */
+  --sidebar: var(--solene-cream);
+  --sidebar-foreground: var(--solene-ink);
+  --sidebar-primary: var(--solene-ink);
+  --sidebar-primary-foreground: var(--solene-cream);
+  --sidebar-accent: var(--solene-sand);
+  --sidebar-accent-foreground: var(--solene-ink);
+  --sidebar-border: #e5dccd;
+  --sidebar-ring: var(--solene-ink);
+}
+
+.dark {
+  --background: #0e0c0a;
+  --foreground: var(--solene-cream);
+  --card: #18130f;
+  --card-foreground: var(--solene-cream);
+  --popover: #18130f;
+  --popover-foreground: var(--solene-cream);
+  --primary: var(--solene-cream);
+  --primary-foreground: var(--solene-ink);
+  --secondary: #2a221c;
+  --secondary-foreground: var(--solene-cream);
+  --muted: #2a221c;
+  --muted-foreground: #b3a99e;
+  --accent: var(--solene-rouge);
+  --accent-foreground: #ffffff;
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: var(--solene-cream);
+  --chart-2: var(--solene-rouge);
+  --chart-3: #b3a99e;
+  --chart-4: #5a4e44;
+  --chart-5: #2a221c;
+  --sidebar: #0e0c0a;
+  --sidebar-foreground: var(--solene-cream);
+  --sidebar-primary: var(--solene-cream);
+  --sidebar-primary-foreground: var(--solene-ink);
+  --sidebar-accent: #2a221c;
+  --sidebar-accent-foreground: var(--solene-cream);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@keyframes waveform-bar {
+  from { height: 15%; }
+  to   { height: 85%; }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+}
+
+:root { --font-heading: Georgia, serif; --font-geist-mono: monospace; --font-display-solene: Georgia, serif; --font-body: system-ui, sans-serif; }

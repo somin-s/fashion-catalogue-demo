@@ -1,0 +1,89 @@
+[
+  {
+    "id": "look-01",
+    "slug": "garden-wedding-provence",
+    "title": "Garden Wedding, Provence",
+    "season": "summer",
+    "mood": "romantic",
+    "hero": "/placeholder.svg",
+    "pieces": [
+      "lavande-linen-midi",
+      "paris-ballet-flat",
+      "structured-tote",
+      "carre-silk-scarf"
+    ],
+    "caption": "Linen that catches the light, a flat for the grass, a scarf in the hair."
+  },
+  {
+    "id": "look-02",
+    "slug": "rooftop-evening",
+    "title": "Rooftop, late summer",
+    "season": "summer",
+    "mood": "editorial",
+    "hero": "/placeholder.svg",
+    "pieces": [
+      "rouge-bias-slip",
+      "riviera-heeled-sandal",
+      "ovale-hoop-earrings"
+    ],
+    "caption": "The slip that does the talking."
+  },
+  {
+    "id": "look-03",
+    "slug": "paris-monday",
+    "title": "Paris Monday",
+    "season": "transitional",
+    "mood": "minimal",
+    "hero": "/placeholder.svg",
+    "pieces": [
+      "ivoire-silk-blouse",
+      "garonne-wide-leg",
+      "chevalier-ankle-boot",
+      "structured-tote"
+    ],
+    "caption": "Tailoring you stop thinking about."
+  },
+  {
+    "id": "look-04",
+    "slug": "weekend-marais",
+    "title": "Weekend, Le Marais",
+    "season": "autumn",
+    "mood": "classic",
+    "hero": "/placeholder.svg",
+    "pieces": [
+      "colette-breton-stripe",
+      "sienne-high-rise-jean",
+      "paris-ballet-flat",
+      "lyon-trench"
+    ],
+    "caption": "Breton, jean, flat, trench. Repeated until it works."
+  },
+  {
+    "id": "look-05",
+    "slug": "atelier-evening",
+    "title": "Atelier evening",
+    "season": "winter",
+    "mood": "editorial",
+    "hero": "/placeholder.svg",
+    "pieces": [
+      "noir-camisole",
+      "obscur-leather-midi",
+      "noir-knee-boot"
+    ],
+    "caption": "Black on black on black."
+  },
+  {
+    "id": "look-06",
+    "slug": "olive-grove",
+    "title": "Olive grove, July",
+    "season": "summer",
+    "mood": "romantic",
+    "hero": "/placeholder.svg",
+    "pieces": [
+      "amelie-prairie",
+      "ete-espadrille",
+      "lunettes-sunglasses"
+    ],
+    "caption": "Floral cotton, jute under foot, soft sun."
+  }
+]

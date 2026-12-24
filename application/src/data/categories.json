@@ -1,0 +1,9 @@
+[
+  { "slug": "dresses",     "label": "Dresses",     "blurb": "Slip, midi, prairie, and bias-cut shapes for every season." },
+  { "slug": "tops",        "label": "Tops",        "blurb": "Blouses, knit tees, camisoles. The pieces you reach for first." },
+  { "slug": "bottoms",     "label": "Bottoms",     "blurb": "Wide-leg trousers, denim, midi skirts. Tailored or fluid." },
+  { "slug": "knitwear",    "label": "Knitwear",    "blurb": "Cashmere crews, ribbed cardigans, soft vests." },
+  { "slug": "outerwear",   "label": "Outerwear",   "blurb": "Trench, blazer, leather. The finishing layer." },
+  { "slug": "shoes",       "label": "Shoes",       "blurb": "Ballet flats, heeled sandals, ankle boots." },
+  { "slug": "accessories", "label": "Accessories", "blurb": "Belts, bags, scarves, earrings. Quiet finishes." }
+]
