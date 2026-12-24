@@ -7,6 +7,14 @@
   },
   "scripts": {
     "test": "node --test model.test.mjs",
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "test:react": "tsc -p tsconfig.json && node --test react.test.mjs"
+  },
+  "devDependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "~5.9.3"
   }
 }

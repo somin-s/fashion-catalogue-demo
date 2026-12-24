@@ -6,6 +6,14 @@ Find available pieces by size, fabric and price. A garment can be available in o
 
 Save the linked file as `index.html` and open it in a browser. Alternatively, download the repository ZIP and open `index.html`. Everything runs locally using synthetic examples.
 
+## Application source
+
+[CartContext.tsx](src/CartContext.tsx) · [cart.ts](src/cart.ts)
+
+The cart provider retains the original React hooks and browser persistence pattern. The public version validates stored items and matches SKU, size and colour when updating or removing a variant.
+
+The React source is independent of the standalone HTML demo. Run **npm install** and **npm run test:react** for strict type checks and rendering tests.
+
 ## What to try
 
 Choose M, then choose Linen. Switch to S and compare the matching pieces. A sold-out size never matches a size filter.
